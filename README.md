@@ -1,8 +1,6 @@
 # FALLINGFORYOU // LYRIC CODE
 
-**A reusable CRT code-editor lyric visualizer engine in vanilla JavaScript and CSS, configured for "fallingforyou" by The 1975.**
 
-Built by [evyarcvs](https://github.com/evyarcvs) · **Live Demo:** [evyarcvs.github.io/fallingforyou](https://evyarcvs.github.io/fallingforyou/)
 
 ```text
   fallingforyou.js *   your_coat.ts   smoke.css   between_the_lines.md
